@@ -1,0 +1,1 @@
+Tatu Green Energy — Modern redesign (forest green -> lime glow). Open index.html in a browser. Videos are embedded from YouTube demo. Replace iframe src with your own video IDs or use local <video> tags and MP4 files in assets/.
